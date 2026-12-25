@@ -1,14 +1,14 @@
 {
   "name": "cardchaos",
   "productName": "Tapis Noir",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Tapis Noir : les grands jeux de cartes, entre amis.",
-  "author": "PrimeSyntaxTiktok",
+  "author": "Zelyvaro",
   "license": "UNLICENSED",
   "private": true,
   "main": "main.js",
-  "homepage": "https://primesyntaxtiktok.github.io/TAPISNOIR/",
-  "repository": { "type": "git", "url": "https://github.com/PrimeSyntaxTiktok/TAPISNOIR.git" },
+  "homepage": "https://zelyvaro.github.io/Tapis-Noir/",
+  "repository": { "type": "git", "url": "https://github.com/Zelyvaro/Tapis-Noir.git" },
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win nsis --publish never"
@@ -23,7 +23,7 @@
   "build": {
     "appId": "com.primesyntax.cardchaos",
     "productName": "Tapis Noir",
-    "copyright": "PrimeSyntaxTiktok",
+    "copyright": "Zelyvaro",
     "directories": { "output": "dist", "buildResources": "build" },
     "files": ["main.js", "preload.js", "package.json", "build/icon.ico", "web/**/*"],
     "electronLanguages": ["fr", "en-US"],
@@ -43,6 +43,6 @@
       "uninstallerIcon": "build/icon.ico",
       "language": "1036"
     },
-    "publish": [{ "provider": "github", "owner": "PrimeSyntaxTiktok", "repo": "TAPISNOIR", "releaseType": "release" }]
+    "publish": [{ "provider": "github", "owner": "Zelyvaro", "repo": "Tapis-Noir", "releaseType": "release" }]
   }
 }

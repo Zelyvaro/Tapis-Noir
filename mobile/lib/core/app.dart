@@ -19,7 +19,7 @@ import 'native.dart';
 abstract final class Brand {
   static const name = 'Tapis Noir';
   static String get slogan => tr('Les grands jeux de cartes, entre amis.', 'The great card games, with friends.');
-  static const repo = 'PrimeSyntaxTiktok/TAPISNOIR';
+  static const repo = 'Zelyvaro/Tapis-Noir';
   static const scheme = 'cardchaos';
 }
 

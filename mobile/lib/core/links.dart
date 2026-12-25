@@ -1,7 +1,7 @@
 /// Liens d'invitation, communs à toutes les plateformes.
 library;
 
-const String site = 'https://primesyntaxtiktok.github.io/TAPISNOIR/';
+const String site = 'https://zelyvaro.github.io/Tapis-Noir/';
 
 /// S'ouvre partout : dans le navigateur d'un téléphone ou d'un PC.
 String joinLink(String code) => '$site?code=$code';

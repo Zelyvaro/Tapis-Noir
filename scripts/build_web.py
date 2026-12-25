@@ -39,7 +39,7 @@ def main():
     if "--local" in sys.argv:
         compile_web("--base-href", "/", "--dart-define=FB_EMULATOR=127.0.0.1")
         return
-    compile_web("--base-href", "/TAPISNOIR/")
+    compile_web("--base-href", "/Tapis-Noir/")
     if DOCS.exists():
         shutil.rmtree(DOCS)
     shutil.copytree(WEB, DOCS)

@@ -17,12 +17,12 @@ import sys
 import urllib.error
 import urllib.request
 
-REPO = "PrimeSyntaxTiktok/TAPISNOIR"
+REPO = "Zelyvaro/Tapis-Noir"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUBSPEC = ROOT / "mobile/pubspec.yaml"
 TOOLS = pathlib.Path(os.environ.get("DEV_TOOLS", pathlib.Path.home() / "dev-tools"))
 FLUTTER, DART = TOOLS / "flutter/bin/flutter.bat", TOOLS / "flutter/bin/dart.bat"
-ME = ["-c", "user.name=PrimeSyntaxTiktok", "-c", "user.email=PrimeSyntaxTiktok@users.noreply.github.com"]
+ME = ["-c", "user.name=Zelyvaro", "-c", "user.email=205991371+Zelyvaro@users.noreply.github.com"]
 ASSETS = ["CARD_CHAOS-release.apk", "CARD_CHAOS-arm64-v8a.apk", "CARD_CHAOS-armeabi-v7a.apk",
           "CARD_CHAOS-debug.apk", "CARD_CHAOS-release.aab", "SHA256SUMS.txt",
           "CARD_CHAOS-Setup.exe", "CARD_CHAOS-Setup.exe.blockmap", "latest.yml"]
@@ -85,7 +85,7 @@ def main():
 
     run("git", "add", "-A")
     if out("git", "status", "--porcelain"):
-        run("git", *ME, "commit", "-m", f"Tapis Noir {tag}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+        run("git", *ME, "commit", "-m", f"Tapis Noir {tag}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     run("git", "tag", tag)
     if not out("git", "remote"):
         run("git", "remote", "add", "origin", f"https://github.com/{REPO}.git")

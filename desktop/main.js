@@ -9,7 +9,7 @@ const { autoUpdater } = require('electron-updater');
 
 const WEB = path.join(__dirname, 'web');
 const HOME = 'app://cardchaos/';
-const AUTH_PAGE = 'https://primesyntaxtiktok.github.io/TAPISNOIR/auth.html';
+const AUTH_PAGE = 'https://zelyvaro.github.io/Tapis-Noir/auth.html';
 // Essais : un dossier de données à part laisse tranquille le jeu installé.
 // Le dossier de données garde l'ancien nom : profils et réglages suivent après le changement de nom.
 app.setPath('userData', process.env.CARDCHAOS_DATA ? path.resolve(process.env.CARDCHAOS_DATA) : path.join(app.getPath('appData'), 'CARD CHAOS'));

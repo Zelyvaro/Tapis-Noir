@@ -24,7 +24,7 @@ final FirebaseConfig firebaseConfig = _emulator.isEmpty ? _prod : FirebaseConfig
 
 /// Google interdit la connexion dans une fenêtre intégrée : cette page s'ouvre dans le navigateur,
 /// puis rend le jeton Google au jeu par un lien `cardchaos://auth`.
-const String _googlePage = 'https://primesyntaxtiktok.github.io/TAPISNOIR/auth.html';
+const String _googlePage = 'https://zelyvaro.github.io/Tapis-Noir/auth.html';
 
 /// État de la connexion au service en ligne.
 enum CloudState { signedOut, connecting, ready, needName, offline, unavailable, banned }

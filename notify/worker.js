@@ -12,7 +12,7 @@
 
 const PROJECT = 'budget-master-pro-27c23';
 const DB = 'https://budget-master-pro-27c23-default-rtdb.europe-west1.firebasedatabase.app/cardchaos';
-const SITE = 'https://primesyntaxtiktok.github.io/TAPISNOIR/';
+const SITE = 'https://zelyvaro.github.io/Tapis-Noir/';
 const KINDS = { turn: 't', invite: 'i', public: 'p', friend: 'r' };
 const GAMES = {
   quinze: ['+15', '+15'], president: ['Président', 'President'], huit: ['8 américain', 'Crazy Eights'],

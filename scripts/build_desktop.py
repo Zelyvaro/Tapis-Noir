@@ -32,7 +32,7 @@ def main():
     # auth.html reste en ligne : l'application l'ouvre dans le navigateur du joueur.
     shutil.copytree(DOCS, web, ignore=shutil.ignore_patterns("auth.*", "vendor", "firebase-messaging-sw.js", "*.mp3", ".nojekyll", "manifest.json"))
     page = web / "index.html"
-    s = page.read_text(encoding="utf-8").replace('<base href="/TAPISNOIR/">', '<base href="/">')
+    s = page.read_text(encoding="utf-8").replace('<base href="/Tapis-Noir/">', '<base href="/">')
     s = re.sub(r'  <script src="vendor/[^\n]+\n|  <link rel="manifest"[^\n]+\n', "", s)
     if '<base href="/">' not in s or "vendor/" in s:
         sys.exit("index.html inattendu")

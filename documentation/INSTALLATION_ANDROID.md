@@ -2,7 +2,7 @@
 
 Android 8.0 ou plus récent, environ 150 Mo libres.
 
-1. Télécharge `CARD_CHAOS-release.apk` depuis la [dernière version](https://github.com/PrimeSyntaxTiktok/TAPISNOIR/releases/latest).
+1. Télécharge `CARD_CHAOS-release.apk` depuis la [dernière version](https://github.com/Zelyvaro/Tapis-Noir/releases/latest).
 2. Ouvre le fichier. Android demande d'autoriser l'installation depuis ton navigateur : accepte, puis **Installer**.
 3. Play Protect peut signaler une application inconnue, car le jeu n'est pas sur le Play Store.
 
